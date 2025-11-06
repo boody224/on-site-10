@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Food Lover Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="sytel.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="navbar container">
+      <div class="brand">
+        <img class="logo" src="https://dummyimage.com/40x40/f97316/ffffff.png&text=🍽" alt="logo">
+        <span class="brand-text">FoodLover</span>
+      </div>
+      <input type="checkbox" id="nav-toggle" />
+      <label for="nav-toggle" class="burger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </label>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Menu</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="overlay"></div>
+
+    <div class="hero-content container">
+      <h1 class="title">
+        Welcome To <span class="highlight">Food Lover</span> Restaurant
+      </h1>
+      <p class="subtitle">Here you can find Most delicacies food in the world</p>
+      <a class="cta" href="#">Book a Table</a>
+    </div>
+  </header>
+
+  <section class="section history">
+    <div class="container">
+      <div class="history-card">
+        <h2 class="section-title">The Food Lover history</h2>
+        <p class="section-subtitle">More than 25+ years of experience</p>
+
+        <div class="history-grid">
+          <div class="history-text">
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consequuntur,
+              quibusdam saepe natus numquam dolorum aliquam ducimus molestias tenetur?
+              Querat, atque blanditiis. Debitis voluptatem sequi quibusdam nihil eveniet
+              obcaecati soluta rem.
+            </p>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quaerat nesciunt
+              aspernatur earum sequi consequatur, quasi iste quod nam esse adipisci neque
+              commodi voluptate deserunt architecto rerum. Blanditiis labore sed sapiente.
+            </p>
+            <a class="btn btn-dark" href="#">LEARN MORE</a>
+          </div>
+
+          <div class="img-grid">
+            <img class="img-card" src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=800" alt="dish 1">
+            <img class="img-card" src="https://images.pexels.com/photos/1640772/pexels-photo-1640772.jpeg?auto=compress&cs=tinysrgb&w=800" alt="dish 2">
+            <img class="img-card" src="https://images.pexels.com/photos/1267320/pexels-photo-1267320.jpeg?auto=compress&cs=tinysrgb&w=800" alt="interior">
+            <img class="img-card" src="https://images.pexels.com/photos/1640774/pexels-photo-1640774.jpeg?auto=compress&cs=tinysrgb&w=800" alt="dish 3">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section special-offers">
+    <div class="container">
+      <h2 class="offers-title">Our Special Offers</h2>
+      <p class="offers-subtitle">More than 25+ years of experience</p>
+      
+      <div class="offers-grid">
+        <div class="offer-card">
+          <div class="offer-image-wrapper">
+            <img class="offer-image" src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop" alt="Quattro Pasta" loading="lazy">
+          </div>
+          <h3 class="offer-name">Quattro Pasta</h3>
+          <p class="offer-description">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nam, quibusdam.</p>
+          <div class="offer-price">
+            <span class="price-old">$55.00</span>
+            <span class="price-new">$18.00</span>
+          </div>
+        </div>
+
+        <div class="offer-card">
+          <div class="offer-image-wrapper">
+            <img class="offer-image" src="https://images.pexels.com/photos/1640772/pexels-photo-1640772.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop" alt="Vegertarian Pasta" loading="lazy">
+          </div>
+          <h3 class="offer-name">Vegertarian Pasta</h3>
+          <p class="offer-description">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nam, quibusdam.</p>
+          <div class="offer-price">
+            <span class="price-old">$55.00</span>
+            <span class="price-new">$18.00</span>
+          </div>
+        </div>
+
+        <div class="offer-card">
+          <div class="offer-image-wrapper">
+            <img class="offer-image" src="https://images.pexels.com/photos/1640774/pexels-photo-1640774.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop" alt="Gluten-Free Pasta" loading="lazy">
+          </div>
+          <h3 class="offer-name">Gluten-Free Pasta</h3>
+          <p class="offer-description">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nam, quibusdam.</p>
+          <div class="offer-price">
+            <span class="price-old">$55.00</span>
+            <span class="price-new">$18.00</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section special-menu">
+    <div class="container">
+      <h2 class="menu-title">Our Special Menu</h2>
+      <p class="menu-subtitle">Order two and get third for free</p>
+      
+      <div class="menu-grid">
+        <div class="menu-column">
+          <div class="menu-item">
+            <div class="menu-item-image">
+              <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop" alt="LASAL CHEESE" loading="lazy">
+            </div>
+            <div class="menu-item-content">
+              <h3 class="menu-item-name">LASAL CHEESE</h3>
+              <p class="menu-item-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. At, explicabo.</p>
+            </div>
+            <div class="menu-item-price">$18.00</div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-image">
+              <img src="https://images.pexels.com/photos/1640772/pexels-photo-1640772.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop" alt="JUMBO CRAB SHRIMP" loading="lazy">
+            </div>
+            <div class="menu-item-content">
+              <h3 class="menu-item-name">JUMBO CRAB SHRIMP</h3>
+              <p class="menu-item-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. At, explicabo.</p>
+            </div>
+            <div class="menu-item-price">$24.00</div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-image">
+              <img src="https://images.pexels.com/photos/1267320/pexels-photo-1267320.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop" alt="KOKTAIL JUCIE" loading="lazy">
+            </div>
+            <div class="menu-item-content">
+              <h3 class="menu-item-name">KOKTAIL JUCIE</h3>
+              <p class="menu-item-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. At, explicabo.</p>
+            </div>
+            <div class="menu-item-price">$12.00</div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-image">
+              <img src="https://images.pexels.com/photos/1640774/pexels-photo-1640774.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop" alt="CAPO STEAK" loading="lazy">
+            </div>
+            <div class="menu-item-content">
+              <h3 class="menu-item-name">CAPO STEAK</h3>
+              <p class="menu-item-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. At, explicabo.</p>
+            </div>
+            <div class="menu-item-price">$60.00</div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-image">
+              <img src="https://images.pexels.com/photos/1640775/pexels-photo-1640775.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop" alt="ORGANIC FRUIT SALAD" loading="lazy">
+            </div>
+            <div class="menu-item-content">
+              <h3 class="menu-item-name">ORGANIC FRUIT SALAD</h3>
+              <p class="menu-item-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. At, explicabo.</p>
+            </div>
+            <div class="menu-item-price">$8.00</div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-image">
+              <img src="https://images.pexels.com/photos/1640773/pexels-photo-1640773.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop" alt="CHEESE PIZZA" loading="lazy">
+            </div>
+            <div class="menu-item-content">
+              <h3 class="menu-item-name">CHEESE PIZZA</h3>
+              <p class="menu-item-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. At, explicabo.</p>
+            </div>
+            <div class="menu-item-price">$18.00</div>
+          </div>
+        </div>
+
+        <div class="menu-column">
+          <div class="menu-item">
+            <div class="menu-item-image">
+              <img src="https://images.pexels.com/photos/1640776/pexels-photo-1640776.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop" alt="KOFTA MEAT" loading="lazy">
+            </div>
+            <div class="menu-item-content">
+              <h3 class="menu-item-name">KOFTA MEAT</h3>
+              <p class="menu-item-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. At, explicabo.</p>
+            </div>
+            <div class="menu-item-price">$40.00</div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-image">
+              <img src="https://images.pexels.com/photos/1640771/pexels-photo-1640771.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop" alt="SPANISH PIES" loading="lazy">
+            </div>
+            <div class="menu-item-content">
+              <h3 class="menu-item-name">SPANISH PIES</h3>
+              <p class="menu-item-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. At, explicabo.</p>
+            </div>
+            <div class="menu-item-price">$14.00</div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-image">
+              <img src="https://images.pexels.com/photos/1640770/pexels-photo-1640770.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop" alt="CHEESE TOST" loading="lazy">
+            </div>
+            <div class="menu-item-content">
+              <h3 class="menu-item-name">CHEESE TOST</h3>
+              <p class="menu-item-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. At, explicabo.</p>
+            </div>
+            <div class="menu-item-price">$6.00</div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-image">
+              <img src="https://images.pexels.com/photos/1640769/pexels-photo-1640769.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop" alt="FRUIT SALAD" loading="lazy">
+            </div>
+            <div class="menu-item-content">
+              <h3 class="menu-item-name">FRUIT SALAD</h3>
+              <p class="menu-item-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. At, explicabo.</p>
+            </div>
+            <div class="menu-item-price">$14.00</div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-image">
+              <img src="https://images.pexels.com/photos/1640768/pexels-photo-1640768.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop" alt="CHICKEN SHAWARMA" loading="lazy">
+            </div>
+            <div class="menu-item-content">
+              <h3 class="menu-item-name">CHICKEN SHAWARMA</h3>
+              <p class="menu-item-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. At, explicabo.</p>
+            </div>
+            <div class="menu-item-price">$20.00</div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-item-image">
+              <img src="https://images.pexels.com/photos/1640767/pexels-photo-1640767.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop" alt="MEGA CHEESE PIZZA" loading="lazy">
+            </div>
+            <div class="menu-item-content">
+              <h3 class="menu-item-name">MEGA CHEESE PIZZA</h3>
+              <p class="menu-item-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. At, explicabo.</p>
+            </div>
+            <div class="menu-item-price">$30.00</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-button-wrapper">
+        <a href="#" class="menu-button">EXPLORE FULL MENU</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section meal-times">
+    <div class="container">
+      <div class="meal-times-grid">
+        <div class="meal-time-item">
+          <div class="meal-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+              <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+              <line x1="6" y1="1" x2="6" y2="4"/>
+              <line x1="10" y1="1" x2="10" y2="4"/>
+              <line x1="14" y1="1" x2="14" y2="4"/>
+              <path d="M8 12h8"/>
+            </svg>
+          </div>
+          <h3 class="meal-title">Breakfast</h3>
+          <p class="meal-time">8:00 am to 10:00 am</p>
+        </div>
+
+        <div class="meal-time-item">
+          <div class="meal-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/>
+              <path d="M8 10h8M8 14h8"/>
+              <path d="M12 6v2M12 16v2"/>
+              <path d="M10 8l2 2 2-2"/>
+            </svg>
+          </div>
+          <h3 class="meal-title">Lunch</h3>
+          <p class="meal-time">4:00 pm to 7:00 pm</p>
+        </div>
+
+        <div class="meal-time-item">
+          <div class="meal-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <line x1="8" y1="12" x2="16" y2="12"/>
+              <line x1="12" y1="8" x2="12" y2="16"/>
+              <path d="M7 7l2 2M15 7l-2 2M7 17l2-2M15 17l-2-2"/>
+            </svg>
+          </div>
+          <h3 class="meal-title">Dinner</h3>
+          <p class="meal-time">9:00 pm to 1:00 Am</p>
+        </div>
+
+        <div class="meal-time-item">
+          <div class="meal-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/>
+              <circle cx="12" cy="8" r="2"/>
+              <path d="M8 12c0-1.5 1.5-3 4-3s4 1.5 4 3"/>
+              <path d="M10 16h4"/>
+              <path d="M8 18h8"/>
+            </svg>
+          </div>
+          <h3 class="meal-title">Dessert</h3>
+          <p class="meal-time">All day</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section food-gallery">
+    <div class="container">
+      <h2 class="gallery-title">Our Food Gallery</h2>
+      
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Grilled Meat Skewers" loading="lazy">
+        </div>
+        
+        <div class="gallery-item">
+          <img src="https://images.pexels.com/photos/1640772/pexels-photo-1640772.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Colorful Salad Bowl" loading="lazy">
+        </div>
+        
+        <div class="gallery-item">
+          <img src="https://images.pexels.com/photos/1267320/pexels-photo-1267320.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Green Salad" loading="lazy">
+        </div>
+        
+        <div class="gallery-item">
+          <img src="https://images.pexels.com/photos/1640774/pexels-photo-1640774.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Avocado Toast" loading="lazy">
+        </div>
+        
+        <div class="gallery-item">
+          <img src="https://images.pexels.com/photos/1640775/pexels-photo-1640775.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Chicken Salad" loading="lazy">
+        </div>
+        
+        <div class="gallery-item">
+          <img src="https://images.pexels.com/photos/1640776/pexels-photo-1640776.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Meatballs" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="info-block">
+            <h3 class="info-title">ADDRESS</h3>
+            <div class="info-item">
+              <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span>Mansoura, Beside studium, Egypt</span>
+            </div>
+            <div class="info-item">
+              <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span>Phone: 123456789</span>
+            </div>
+            <div class="info-item">
+              <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+              <span>support@foodlover.com</span>
+            </div>
+          </div>
+
+          <div class="info-block">
+            <h3 class="info-title">WORKING HOURS</h3>
+            <p class="info-text">8:00 am to 11:00 pm on Weekdays</p>
+            <p class="info-text">11:00 am to 1:00 Am on Weekends</p>
+          </div>
+
+          <div class="info-block">
+            <h3 class="info-title">FOLLOW US</h3>
+            <div class="social-icons">
+              <a href="#" class="social-icon" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                </svg>
+              </a>
+              <a href="#" class="social-icon" aria-label="Twitter">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"/>
+                </svg>
+              </a>
+              <a href="#" class="social-icon" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrapper">
+          <form class="contact-form">
+            <input type="text" class="form-input" placeholder="Full Name" required>
+            <input type="email" class="form-input" placeholder="Email Address" required>
+            <input type="text" class="form-input" placeholder="Subject" required>
+            <textarea class="form-input form-textarea" placeholder="Message" rows="5" required></textarea>
+            <button type="submit" class="form-button">SEND MESSAGE</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">
+        Copyright © 2024 All rights reserved | designed by <span class="footer-name">Student Name</span>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
